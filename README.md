@@ -1,2 +1,2 @@
 # my-first-git-resipotary
-shenzzzz/my-first-git-project-sw
+This is my git hub first project that learning git commands, workflow and version control.
